@@ -1,0 +1,22 @@
+Race,Driver,AvgLapTimeDelta,PositionsLost,Penalties,Mistakes
+Shanghai Sprint,Lewis Hamilton,-0.15,0,0,0
+Shanghai Sprint,Oscar Piastri,0.22,1,0,1
+Miami Sprint,Lando Norris,-0.10,0,0,0
+Belgium Sprint,Max Verstappen,-0.08,0,0,0
+Monaco Sprint,Charles Leclerc,-0.05,0,1,0
+Monaco Sprint,Sergio Perez,0.12,2,0,1
+Barcelona Sprint,Carlos Sainz,-0.20,0,0,0
+Barcelona Sprint,George Russell,0.18,1,1,1
+Silverstone Sprint,Lewis Hamilton,-0.12,0,0,0
+Silverstone Sprint,Lando Norris,0.25,1,0,1
+Zandvoort Sprint,Max Verstappen,-0.07,0,0,0
+Zandvoort Sprint,Oscar Piastri,0.15,1,1,1
+Spa Sprint,Charles Leclerc,-0.09,0,0,0
+Spa Sprint,Sergio Perez,0.20,1,0,0
+Austin Sprint,Carlos Sainz,-0.18,0,0,0
+Austin Sprint,George Russell,0.10,2,1,1
+Las Vegas Sprint,Lewis Hamilton,-0.14,0,0,0
+Las Vegas Sprint,Lando Norris,0.30,1,0,1
+Abu Dhabi Sprint,Max Verstappen,-0.11,0,0,0
+Abu Dhabi Sprint,Oscar Piastri,0.19,1,0,0
+Interlagos Sprint,Charles Leclerc,-0.03,0,0,0

@@ -1,0 +1,23 @@
+Season,Race,Driver,Team,Finish_Position,Grid_Position,Points,Teammate,Teammate_Finish
+2024,Bahrain,Verstappen,Red Bull,1,1,26,Perez,2
+2024,Bahrain,Perez,Red Bull,2,5,18,Verstappen,1
+2024,Bahrain,Hamilton,Mercedes,7,9,6,Russell,5
+2024,Bahrain,Russell,Mercedes,5,3,10,Hamilton,7
+2024,Bahrain,Leclerc,Ferrari,4,2,12,Sainz,3
+2024,Bahrain,Sainz,Ferrari,3,4,15,Leclerc,4
+2024,Saudi Arabia,Verstappen,Red Bull,1,1,25,Perez,2
+2024,Saudi Arabia,Perez,Red Bull,2,3,18,Verstappen,1
+2024,Saudi Arabia,Hamilton,Mercedes,9,8,2,Russell,6
+2024,Saudi Arabia,Russell,Mercedes,6,7,8,Hamilton,9
+2024,Saudi Arabia,Leclerc,Ferrari,3,2,15,Sainz,4
+2024,Saudi Arabia,Sainz,Ferrari,4,5,12,Leclerc,3
+2024,Australia,Verstappen,Red Bull,1,1,26,Perez,3
+2024,Australia,Perez,Red Bull,2,4,18,Verstappen,1
+2024,Australia,Hamilton,Mercedes,3,2,15,Russell,4
+2024,Australia,Russell,Mercedes,4,3,12,Hamilton,3
+2024,Australia,Leclerc,Ferrari,5,6,10,Sainz,8
+2024,Australia,Sainz,Ferrari,6,5,8,Leclerc,7
+2024,Italy,Verstappen,Red Bull,1,1,26,Perez,2
+2024,Italy,Perez,Red Bull,2,3,18,Verstappen,1
+2024,Italy,Hamilton,Mercedes,4,2,15,Russell,5
+2024,Italy,Russell,Mercedes,3,4,18,Hamilton,4
